@@ -1,0 +1,145 @@
+body {
+  min-height: 97vh;
+
+}
+
+#app {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  overflow-x: auto;
+  flex-shrink: 1;
+  width: 100%;
+  min-height: 96vh;
+}
+
+.header {
+  width: 40%;
+  height: 97vh;
+  text-align: center;
+  background: linear-gradient(135deg, #87b4c9, #b3cce3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.header h1 {
+  padding: 30vh;
+  font-size: 10vh;
+}
+
+.form-content {
+  width: 60%;
+  height: 97vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.form-content a {
+  display: flex;
+  color: #1976d2;
+  font-size: 1.2rem;
+  justify-content: right;
+  width: 40%;
+}
+
+.form-content h1 {
+  font-size: 2.5rem;
+  color: #1976d2;
+  margin-bottom: 20px;
+}
+
+.form-content input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+
+.input-container {
+  position: relative;
+  padding: 0;
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.input-container input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+
+.input-container input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 12px;
+  z-index: 1; 
+}
+
+.form-content button {
+  padding: 12px;
+  background: linear-gradient(135deg, #87b4c9, #b3cce3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 20%;
+}
+
+.form-content button:hover {
+  background-color: #135ba1;
+}
+
+@media (max-width: 768px) {
+  #app {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .form-content {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .input-container input {
+    width: 80%;
+  }
+
+  .form-content input {
+    width: 80%;
+  }
+
+  .form-content button {
+    width: 50%;
+  }
+}

@@ -1,0 +1,37 @@
+body {
+  min-height: 97vh;
+}
+
+#home {
+  min-width: 100%;
+  min-height: 97vh;
+  overflow-x: auto;
+  flex-shrink: 1;
+}
+
+.header {
+  width: 98.5%;
+  text-align: center;
+  background: linear-gradient(135deg, #87b4c9, #b3cce3);
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  color: white;
+  gap: 50px;
+}
+.header span {
+  font-size: 20px;
+  font-weight: bold;
+}
+.profile {
+  margin-left: auto;
+}
+
+.profile span {
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.profile i {
+  cursor: pointer;
+}
